@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دريم سات | Dream Sat - للإلكترونيات والأطباق الفضائية</title>
+<meta name="description" content="دريم سات - محل إلكترونيات متكامل. ريسيفرات، كاميرات مراقبة، سماعات، أطباق دش، IPTV سنوي بـ500ج بديل شاهد ونيتفليكس. تواصل: 01000473832">
+<meta name="keywords" content="دريم سات, dream sat, ريسيفرات, كاميرات مراقبة, سماعات, IPTV, أطباق دش, ريموت كنترول, إلكترونيات مصر">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif;background:#080818;color:#fff;direction:rtl;overflow-x:hidden}
+:root{
+  --gold:#f5c518;--gold2:#e8a800;--gold3:rgba(245,197,24,0.12);
+  --dark:#080818;--dark2:#0f0f28;--card:#0d0d2a;--card2:#111135;
+  --border:rgba(245,197,24,0.18);--border2:rgba(245,197,24,0.35);
+  --green:#25D366;
+}
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--dark)}
+::-webkit-scrollbar-thumb{background:var(--gold2);border-radius:3px}
+
+/* NAV */
+nav{
+  position:fixed;top:0;right:0;left:0;z-index:999;
+  background:rgba(8,8,24,0.94);backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--border);
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0.85rem 2rem;
+}
+.logo-text{font-size:1.35rem;font-weight:900;background:linear-gradient(90deg,var(--gold),#fff 60%,var(--gold));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.logo-sub{font-size:0.62rem;color:rgba(255,255,255,0.35);display:block;-webkit-text-fill-color:rgba(255,255,255,0.35)}
+.nav-links{display:flex;gap:0.2rem}
+.nav-link{background:none;border:none;color:rgba(255,255,255,0.6);padding:0.4rem 0.8rem;border-radius:8px;font-family:'Cairo',sans-serif;font-size:0.83rem;cursor:pointer;transition:all 0.2s}
+.nav-link:hover{color:var(--gold);background:var(--gold3)}
+.nav-wa{display:flex;align-items:center;gap:0.5rem;background:var(--green);color:#fff;padding:0.5rem 1.1rem;border-radius:50px;font-weight:700;font-size:0.83rem;text-decoration:none;transition:all 0.2s;font-family:'Cairo',sans-serif}
+.nav-wa:hover{filter:brightness(1.1);transform:scale(1.03)}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:7rem 2rem 4rem;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 40%,rgba(37,99,235,0.18) 0%,transparent 70%),radial-gradient(ellipse 40% 30% at 80% 20%,rgba(245,197,24,0.07) 0%,transparent 60%)}
+.star{position:absolute;width:2px;height:2px;background:rgba(255,255,255,0.7);border-radius:50%;animation:twinkle 3s infinite alternate}
+@keyframes twinkle{0%{opacity:0.1}100%{opacity:0.9}}
+.hero-badge{display:inline-flex;align-items:center;gap:0.5rem;background:rgba(245,197,24,0.1);border:1px solid var(--border2);color:var(--gold);padding:0.4rem 1rem;border-radius:50px;font-size:0.78rem;font-weight:700;margin-bottom:1.5rem;animation:fadeDown 0.6s ease both}
+@keyframes fadeDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:none}}
+.hero h1{font-size:clamp(2rem,6vw,3.8rem);font-weight:900;line-height:1.1;margin-bottom:1rem;animation:fadeUp 0.7s 0.1s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:1.05rem;color:rgba(255,255,255,0.65);max-width:560px;line-height:1.8;margin-bottom:2rem;animation:fadeUp 0.7s 0.2s ease both}
+.hero-btns{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;animation:fadeUp 0.7s 0.3s ease both}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:#000;padding:0.85rem 2rem;border-radius:50px;font-weight:900;font-size:0.95rem;text-decoration:none;border:none;cursor:pointer;transition:all 0.25s;font-family:'Cairo',sans-serif;box-shadow:0 4px 24px rgba(245,197,24,0.3)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 8px 32px rgba(245,197,24,0.5)}
+.btn-ghost{background:transparent;color:#fff;padding:0.85rem 2rem;border-radius:50px;font-weight:700;font-size:0.95rem;border:1.5px solid rgba(255,255,255,0.22);cursor:pointer;transition:all 0.2s;font-family:'Cairo',sans-serif;text-decoration:none}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold);background:var(--gold3)}
+.hero-cats{display:flex;flex-wrap:wrap;gap:0.6rem;justify-content:center;margin-top:3rem;animation:fadeUp 0.7s 0.4s ease both}
+.hero-cat{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:0.55rem 1rem;font-size:0.78rem;color:rgba(255,255,255,0.7);cursor:pointer;transition:all 0.2s}
+.hero-cat:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+
+/* SECTIONS */
+.section{padding:5rem 2rem}
+.sec-head{text-align:center;margin-bottom:3rem}
+.sec-head h2{font-size:1.9rem;font-weight:900}
+.sec-head h2 span{color:var(--gold)}
+.sec-head p{color:rgba(255,255,255,0.45);margin-top:0.4rem;font-size:0.88rem}
+.gold-line{width:50px;height:3px;background:linear-gradient(90deg,var(--gold),#2563eb);border-radius:2px;margin:0.8rem auto 0}
+
+/* PRODUCTS */
+.products-nav{display:flex;gap:0.5rem;flex-wrap:wrap;justify-content:center;margin-bottom:2.5rem}
+.pnav-btn{background:var(--card);border:1px solid var(--border);color:rgba(255,255,255,0.6);padding:0.5rem 1.1rem;border-radius:50px;font-size:0.82rem;cursor:pointer;transition:all 0.2s;font-family:'Cairo',sans-serif}
+.pnav-btn.active,.pnav-btn:hover{background:var(--gold3);border-color:var(--gold);color:var(--gold);font-weight:700}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem;max-width:1100px;margin:0 auto}
+.prod-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:1.5rem;cursor:pointer;transition:all 0.25s;position:relative;overflow:hidden}
+.prod-card:hover{border-color:var(--gold);transform:translateY(-5px);box-shadow:0 16px 40px rgba(245,197,24,0.12)}
+.prod-card.hidden{display:none}
+.prod-emoji{font-size:2.4rem;margin-bottom:0.8rem}
+.prod-name{font-size:1rem;font-weight:700;margin-bottom:0.3rem}
+.prod-desc{font-size:0.77rem;color:rgba(255,255,255,0.48);line-height:1.6;margin-bottom:1rem}
+.prod-price-range{display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;margin-bottom:0.8rem}
+.price-from{background:rgba(245,197,24,0.1);color:var(--gold);padding:0.22rem 0.65rem;border-radius:50px;font-size:0.73rem;font-weight:700;border:1px solid rgba(245,197,24,0.22)}
+.price-blue{background:rgba(37,99,235,0.1);color:#60a5fa;border-color:rgba(37,99,235,0.3)}
+.see-all-btn{background:var(--gold3);color:var(--gold);border:1px solid var(--border2);padding:0.35rem 0.8rem;border-radius:8px;font-size:0.73rem;font-weight:700;cursor:pointer;transition:all 0.2s;font-family:'Cairo',sans-serif;width:100%;text-align:center}
+.see-all-btn:hover{background:var(--gold);color:#000}
+
+/* MODAL */
+.modal-overlay{position:fixed;inset:0;background:rgba(0,0,0,0.88);z-index:1000;display:flex;align-items:center;justify-content:center;padding:1rem;opacity:0;pointer-events:none;transition:opacity 0.25s}
+.modal-overlay.open{opacity:1;pointer-events:all}
+.modal{background:var(--card2);border:1px solid var(--border2);border-radius:20px;padding:2rem;max-width:540px;width:100%;max-height:88vh;overflow-y:auto;transform:translateY(20px);transition:transform 0.25s;position:relative}
+.modal-overlay.open .modal{transform:none}
+.modal-close{position:absolute;top:1rem;left:1rem;background:rgba(255,255,255,0.07);border:none;color:#fff;width:32px;height:32px;border-radius:50%;font-size:1rem;cursor:pointer;transition:all 0.2s}
+.modal-close:hover{background:rgba(245,197,24,0.2);color:var(--gold)}
+.modal-emoji{font-size:2.8rem;margin-bottom:0.5rem}
+.modal-title{font-size:1.35rem;font-weight:900;margin-bottom:0.3rem}
+.modal-desc{color:rgba(255,255,255,0.55);font-size:0.85rem;line-height:1.7;margin-bottom:1.4rem}
+.price-list{border-radius:12px;overflow:hidden;border:1px solid var(--border)}
+.price-list-head{background:linear-gradient(135deg,rgba(245,197,24,0.14),rgba(37,99,235,0.08));padding:0.65rem 1rem;font-weight:700;font-size:0.85rem;color:var(--gold);border-bottom:1px solid var(--border);display:flex;justify-content:space-between}
+.price-item{display:flex;align-items:center;justify-content:space-between;padding:0.7rem 1rem;border-bottom:1px solid rgba(255,255,255,0.04);transition:background 0.15s}
+.price-item:last-child{border-bottom:none}
+.price-item:hover{background:rgba(245,197,24,0.05)}
+.price-item-name{font-size:0.85rem;color:rgba(255,255,255,0.78)}
+.price-item-val{font-size:0.88rem;font-weight:700;color:var(--gold);background:var(--gold3);padding:0.18rem 0.65rem;border-radius:50px}
+.modal-wa-btn{display:flex;align-items:center;justify-content:center;gap:0.6rem;background:var(--green);color:#fff;padding:0.9rem;border-radius:12px;font-weight:700;font-size:0.95rem;text-decoration:none;margin-top:1.1rem;transition:all 0.2s;border:none;cursor:pointer;font-family:'Cairo',sans-serif;width:100%}
+.modal-wa-btn:hover{filter:brightness(1.1);transform:scale(1.02)}
+
+/* IPTV */
+.iptv-section{background:linear-gradient(135deg,#07071d,#0a1535,#07071d);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.iptv-hero{display:flex;flex-wrap:wrap;gap:3rem;align-items:flex-start;max-width:1100px;margin:0 auto}
+.iptv-text{flex:1;min-width:280px}
+.iptv-badge{display:inline-flex;align-items:center;gap:0.4rem;background:rgba(229,9,20,0.15);border:1px solid rgba(229,9,20,0.3);color:#e50914;padding:0.3rem 0.8rem;border-radius:50px;font-size:0.75rem;font-weight:700;margin-bottom:1rem}
+.iptv-text h2{font-size:1.9rem;font-weight:900;margin-bottom:0.5rem}
+.iptv-text h2 span{color:var(--gold)}
+.iptv-text p{color:rgba(255,255,255,0.55);line-height:1.8;font-size:0.9rem;margin-bottom:1.5rem}
+.cmp-table{width:100%;border-collapse:collapse;font-size:0.82rem;background:var(--card);border-radius:12px;overflow:hidden;border:1px solid var(--border)}
+.cmp-table th{padding:0.6rem 0.7rem;text-align:center;font-weight:700;font-size:0.78rem;color:rgba(255,255,255,0.45);border-bottom:1px solid var(--border)}
+.cmp-table td{padding:0.65rem 0.7rem;text-align:center;border-bottom:1px solid rgba(255,255,255,0.04)}
+.cmp-table tr:last-child td{border-bottom:none}
+.cmp-label{text-align:right !important;color:rgba(255,255,255,0.7)}
+.col-us{color:var(--gold);font-weight:700}
+.col-other{color:rgba(255,255,255,0.3)}
+.chk{color:#4ade80}.crs{color:#f87171}
+.iptv-price-box{flex:0 0 270px;background:var(--card);border:2px solid var(--gold);border-radius:20px;padding:2rem;text-align:center;position:relative;box-shadow:0 0 40px rgba(245,197,24,0.15)}
+.iptv-price-box::before{content:'⭐ الأكثر مبيعاً';position:absolute;top:-14px;right:50%;transform:translateX(50%);background:var(--gold);color:#000;padding:0.22rem 1rem;border-radius:50px;font-size:0.72rem;font-weight:900;white-space:nowrap}
+.iptv-price{font-size:3.2rem;font-weight:900;color:var(--gold);line-height:1}
+.iptv-sub{color:rgba(255,255,255,0.35);font-size:0.82rem;margin-bottom:0.3rem}
+.iptv-old{color:rgba(255,255,255,0.25);text-decoration:line-through;font-size:0.85rem;margin-bottom:1.2rem}
+.iptv-features{list-style:none;text-align:right;margin-bottom:1.5rem}
+.iptv-features li{padding:0.42rem 0;border-bottom:1px solid rgba(255,255,255,0.05);font-size:0.82rem;color:rgba(255,255,255,0.78);display:flex;align-items:center;gap:0.5rem;justify-content:flex-end}
+.iptv-features li:last-child{border-bottom:none}
+
+/* PAYMENT */
+.payment-section{background:var(--dark2)}
+.pay-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;max-width:900px;margin:0 auto}
+.pay-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:1.5rem;text-align:center;transition:all 0.2s}
+.pay-card:hover{border-color:var(--gold);transform:translateY(-3px)}
+.pay-icon{font-size:2.4rem;margin-bottom:0.7rem}
+.pay-name{font-weight:700;margin-bottom:0.3rem}
+.pay-desc{font-size:0.78rem;color:rgba(255,255,255,0.42);line-height:1.6}
+
+/* CONTACT */
+.contact-section{text-align:center;background:var(--dark)}
+.contact-box{max-width:620px;margin:0 auto;background:var(--card);border:1px solid var(--border);border-radius:24px;padding:2.5rem 2rem}
+.inq-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1.5rem 0}
+.inq-step{background:var(--dark);border:1px solid var(--border);border-radius:12px;padding:1rem}
+.inq-num{width:28px;height:28px;background:var(--gold);color:#000;border-radius:50%;font-weight:900;font-size:0.83rem;display:flex;align-items:center;justify-content:center;margin:0 auto 0.5rem}
+.inq-step p{font-size:0.72rem;color:rgba(255,255,255,0.48);line-height:1.5}
+.phone-big{font-size:1.8rem;font-weight:900;color:var(--gold);letter-spacing:2px;margin:1rem 0 0.3rem}
+.wa-big{display:flex;align-items:center;justify-content:center;gap:0.7rem;background:var(--green);color:#fff;padding:1rem 2.5rem;border-radius:50px;font-size:1.05rem;font-weight:700;text-decoration:none;margin-top:1.2rem;transition:all 0.2s;border:none;cursor:pointer;font-family:'Cairo',sans-serif}
+.wa-big:hover{filter:brightness(1.1);transform:scale(1.03)}
+
+footer{background:#04040e;border-top:1px solid var(--border);padding:2rem;text-align:center;color:rgba(255,255,255,0.28);font-size:0.78rem}
+footer strong{color:var(--gold)}
+footer a{color:var(--gold);text-decoration:none}
+
+@media(max-width:640px){
+  nav{padding:0.8rem 1rem}
+  .nav-links{display:none}
+  .iptv-price-box{flex:1 1 100%}
+  .inq-steps{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div style="display:flex;align-items:center;gap:0.6rem">
+    <span style="font-size:1.5rem">🛰️</span>
+    <div>
+      <span class="logo-text">دريم سات</span>
+      <span class="logo-sub">Dream Sat — إلكترونيات وأطباق فضائية</span>
+    </div>
+  </div>
+  <div class="nav-links">
+    <button class="nav-link" onclick="goTo('#products')">المنتجات</button>
+    <button class="nav-link" onclick="goTo('#iptv')">IPTV</button>
+    <button class="nav-link" onclick="goTo('#payment')">الدفع</button>
+    <button class="nav-link" onclick="goTo('#contact')">تواصل</button>
+  </div>
+  <a href="https://wa.me/201000473832" class="nav-wa" target="_blank">📲 واتساب</a>
+</nav>
+
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div id="starsWrap"></div>
+  <div class="hero-badge">🏆 محل إلكترونيات موثوق في مصر</div>
+  <h1>كل اللي تحتاجه<br>من <span>إلكترونيات</span><br>في مكان واحد</h1>
+  <p>ريسيفرات • كاميرات مراقبة • سماعات • أطباق دش • IPTV سنوي بـ500ج — كل حاجة بأسعار تنافسية</p>
+  <div class="hero-btns">
+    <button class="btn-gold" onclick="goTo('#products')">🛍️ تصفح المنتجات</button>
+    <button class="btn-ghost" onclick="goTo('#iptv')">📺 اشتراك IPTV</button>
+  </div>
+  <div class="hero-cats">
+    <div class="hero-cat" onclick="filterProds('receivers',null)">📺 ريسيفرات</div>
+    <div class="hero-cat" onclick="filterProds('cameras',null)">📹 كاميرات</div>
+    <div class="hero-cat" onclick="filterProds('remotes',null)">🎮 ريموتات</div>
+    <div class="hero-cat" onclick="filterProds('earphones',null)">🎧 سماعات</div>
+    <div class="hero-cat" onclick="filterProds('accessories',null)">🔌 إكسسوارات</div>
+    <div class="hero-cat" onclick="goTo('#iptv')">📡 IPTV</div>
+  </div>
+</div>
+
+<!-- PRODUCTS -->
+<section class="section" id="products" style="background:#09091f">
+  <div class="sec-head">
+    <h2>منتجاتنا <span>المتاحة</span></h2>
+    <p>اضغط على أي منتج لتشوف قائمة الأسعار كاملة من الأرخص للأغلى</p>
+    <div class="gold-line"></div>
+  </div>
+  <div class="products-nav">
+    <button class="pnav-btn active" onclick="filterProds('all',this)">الكل</button>
+    <button class="pnav-btn" onclick="filterProds('receivers',this)">📺 ريسيفرات</button>
+    <button class="pnav-btn" onclick="filterProds('cameras',this)">📹 كاميرات</button>
+    <button class="pnav-btn" onclick="filterProds('dish',this)">📡 أطباق دش</button>
+    <button class="pnav-btn" onclick="filterProds('remotes',this)">🎮 ريموتات</button>
+    <button class="pnav-btn" onclick="filterProds('earphones',this)">🎧 سماعات</button>
+    <button class="pnav-btn" onclick="filterProds('accessories',this)">🔌 إكسسوارات</button>
+  </div>
+  <div class="product-grid">
+    <div class="prod-card" data-cat="receivers" onclick="openModal('receivers')">
+      <div class="prod-emoji">📺</div>
+      <div class="prod-name">ريسيفرات</div>
+      <div class="prod-desc">ريسيفرات بكل الأنواع — عادي، HD، 4K، IPTV — مناسب لكل طبق وكل شبكة</div>
+      <div class="prod-price-range"><span class="price-from">من 500 ج</span><span class="price-from price-blue">لـ 2000 ج</span></div>
+      <button class="see-all-btn">👁 قائمة الأسعار كاملة</button>
+    </div>
+    <div class="prod-card" data-cat="cameras" onclick="openModal('cameras')">
+      <div class="prod-emoji">📹</div>
+      <div class="prod-name">كاميرات مراقبة</div>
+      <div class="prod-desc">كاميرات وسيستمات مراقبة للمنازل والمحلات — داخلي وخارجي</div>
+      <div class="prod-price-range"><span class="price-from">كاميرات وسيستمات كاملة</span></div>
+      <button class="see-all-btn">👁 قائمة الأسعار كاملة</button>
+    </div>
+    <div class="prod-card" data-cat="dish" onclick="openModal('dish')">
+      <div class="prod-emoji">📡</div>
+      <div class="prod-name">أطباق الدش</div>
+      <div class="prod-desc">أطباق بأحجام مختلفة، LNB، كيبل دش — كل مستلزمات الدش</div>
+      <div class="prod-price-range"><span class="price-from">أحجام متعددة</span></div>
+      <button class="see-all-btn">👁 قائمة الأسعار كاملة</button>
+    </div>
+    <div class="prod-card" data-cat="remotes" onclick="openModal('remotes')">
+      <div class="prod-emoji">🎮</div>
+      <div class="prod-name">ريموت كنترول</div>
+      <div class="prod-desc">ريموتات لكل الأجهزة — صيني، كويس، أصلي، IPTV، Universal</div>
+      <div class="prod-price-range"><span class="price-from">من 25 ج</span><span class="price-from price-blue">لـ 120 ج</span></div>
+      <button class="see-all-btn">👁 قائمة الأسعار كاملة</button>
+    </div>
+    <div class="prod-card" data-cat="earphones" onclick="openModal('earphones')">
+      <div class="prod-emoji">🎧</div>
+      <div class="prod-name">سماعات وإيربود</div>
+      <div class="prod-desc">إيربود لاسلكي، هيدفون، سماعات بلوتوث — لكل الميزانيات</div>
+      <div class="prod-price-range"><span class="price-from">إيربود 275–700 ج</span><span class="price-from price-blue">هيدفون 175–500 ج</span></div>
+      <button class="see-all-btn">👁 قائمة الأسعار كاملة</button>
+    </div>
+    <div class="prod-card" data-cat="accessories" onclick="openModal('accessories')">
+      <div class="prod-emoji">🔌</div>
+      <div class="prod-name">شواحن وإكسسوارات</div>
+      <div class="prod-desc">شواحن لكل الأجهزة، وصلات AV، 1 في 1، ماوس، كيبورد</div>
+      <div class="prod-price-range"><span class="price-from">أسعار متنوعة</span></div>
+      <button class="see-all-btn">👁 قائمة الأسعار كاملة</button>
+    </div>
+    <div class="prod-card" data-cat="accessories" onclick="openModal('radio')">
+      <div class="prod-emoji">📻</div>
+      <div class="prod-name">راديو وأجهزة متنوعة</div>
+      <div class="prod-desc">أجهزة راديو وإلكترونيات متنوعة بأسعار تنافسية</div>
+      <div class="prod-price-range"><span class="price-from">أسعار متنوعة</span></div>
+      <button class="see-all-btn">👁 قائمة الأسعار كاملة</button>
+    </div>
+  </div>
+</section>
+
+<!-- IPTV -->
+<section class="section iptv-section" id="iptv">
+  <div class="sec-head">
+    <h2>اشتراك <span>IPTV</span> السنوي</h2>
+    <p>بديل شاهد ونيتفليكس — كل القنوات والأفلام والمسلسلات بسعر مميز</p>
+    <div class="gold-line"></div>
+  </div>
+  <div class="iptv-hero">
+    <div class="iptv-text">
+      <div class="iptv-badge">📺 بديل شاهد ونيتفليكس</div>
+      <h2>كل <span>قنواتك</span> وأفلامك<br>في اشتراك واحد</h2>
+      <p>اشتراك IPTV سنوي بيديك آلاف القنوات الحية والأفلام والمسلسلات والرياضة — شغال على التلفزيون والموبايل والريسيفر — بربع سعر نيتفليكس</p>
+      <table class="cmp-table">
+        <tr>
+          <th class="cmp-label">المقارنة</th>
+          <th style="color:var(--gold)">🛰️ دريم سات</th>
+          <th>شاهد</th>
+          <th>نيتفليكس</th>
+        </tr>
+        <tr>
+          <td class="cmp-label">السعر السنوي</td>
+          <td class="col-us">500 ج</td>
+          <td class="col-other">1200+ ج</td>
+          <td class="col-other">2000+ ج</td>
+        </tr>
+        <tr>
+          <td class="cmp-label">قنوات حية</td>
+          <td class="col-us chk">✔</td>
+          <td class="col-us chk">✔</td>
+          <td class="col-other crs">✘</td>
+        </tr>
+        <tr>
+          <td class="cmp-label">رياضة وبريميرليج</td>
+          <td class="col-us chk">✔</td>
+          <td class="col-us chk">✔</td>
+          <td class="col-other crs">✘</td>
+        </tr>
+        <tr>
+          <td class="cmp-label">أفلام ومسلسلات</td>
+          <td class="col-us chk">✔</td>
+          <td class="col-us chk">✔</td>
+          <td class="col-us chk">✔</td>
+        </tr>
+        <tr>
+          <td class="cmp-label">شغال على ريسيفر</td>
+          <td class="col-us chk">✔</td>
+          <td class="col-other crs">✘</td>
+          <td class="col-other crs">✘</td>
+        </tr>
+        <tr>
+          <td class="cmp-label">موبايل + TV</td>
+          <td class="col-us chk">✔</td>
+          <td class="col-us chk">✔</td>
+          <td class="col-us chk">✔</td>
+        </tr>
+      </table>
+    </div>
+    <div class="iptv-price-box">
+      <div class="iptv-sub">اشتراك سنوي</div>
+      <div class="iptv-price">500<span style="font-size:1.4rem">ج</span></div>
+      <div class="iptv-sub">للسنة كاملة</div>
+      <div class="iptv-old">بدلاً من 2000+ ج</div>
+      <ul class="iptv-features">
+        <li>📺 آلاف القنوات الحية <span class="chk">✔</span></li>
+        <li>⚽ رياضة وبريميرليج <span class="chk">✔</span></li>
+        <li>🎬 أفلام ومسلسلات عربي وأجنبي <span class="chk">✔</span></li>
+        <li>📱 موبايل + تلفزيون + ريسيفر <span class="chk">✔</span></li>
+        <li>🔄 تحديثات مستمرة <span class="chk">✔</span></li>
+        <li>🆘 دعم فني مباشر <span class="chk">✔</span></li>
+      </ul>
+      <a href="https://wa.me/201000473832?text=السلام%20عليكم،%20عاوز%20اشتراك%20IPTV%20سنوي%20بـ500ج" class="modal-wa-btn" target="_blank">
+        📲 اشترك دلوقتي عبر واتساب
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PAYMENT -->
+<section class="section payment-section" id="payment">
+  <div class="sec-head">
+    <h2>وسائل <span>الدفع</span></h2>
+    <p>ادفع بالطريقة اللي تريحك — رقم الدفع: 01000473832</p>
+    <div class="gold-line"></div>
+  </div>
+  <div class="pay-grid">
+    <div class="pay-card">
+      <div class="pay-icon">💵</div>
+      <div class="pay-name">كاش</div>
+      <div class="pay-desc">دفع نقدي في المحل مباشرةً أو عند الاستلام</div>
+    </div>
+    <div class="pay-card">
+      <div class="pay-icon">📱</div>
+      <div class="pay-name">إنستا باي</div>
+      <div class="pay-desc">حول على رقم 01000473832 عبر تطبيق إنستا باي</div>
+    </div>
+    <div class="pay-card">
+      <div class="pay-icon">👛</div>
+      <div class="pay-name">محافظ إلكترونية</div>
+      <div class="pay-desc">فودافون كاش، اورنج موني، إتصالات كاش، وي باي</div>
+    </div>
+    <div class="pay-card">
+      <div class="pay-icon">💬</div>
+      <div class="pay-name">استفسر وادفع</div>
+      <div class="pay-desc">ابعتلنا على واتساب وهنبعتلك رقم الدفع فوراً</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+  <div class="sec-head">
+    <h2>استفسر <span>وادفع</span></h2>
+    <p>3 خطوات بسيطة للحصول على منتجك</p>
+    <div class="gold-line"></div>
+  </div>
+  <div class="contact-box">
+    <div class="inq-steps">
+      <div class="inq-step">
+        <div class="inq-num">1</div>
+        <p>اختار المنتج اللي عاوزه من الموقع</p>
+      </div>
+      <div class="inq-step">
+        <div class="inq-num">2</div>
+        <p>ابعت على واتساب وهنبعتلك السعر ورقم الدفع</p>
+      </div>
+      <div class="inq-step">
+        <div class="inq-num">3</div>
+        <p>ادفع بالطريقة المناسبة وخد منتجك</p>
+      </div>
+    </div>
+    <p style="color:rgba(255,255,255,0.35);font-size:0.82rem">رقم التواصل والدفع</p>
+    <div class="phone-big">📞 01000473832</div>
+    <p style="color:rgba(255,255,255,0.28);font-size:0.78rem;margin-top:0.3rem">واتساب متاح على نفس الرقم</p>
+    <a href="https://wa.me/201000473832?text=السلام%20عليكم،%20عاوز%20استفسر%20عن%20منتج%20من%20دريم%20سات" class="wa-big" target="_blank">
+      💬 ابدأ المحادثة على واتساب
+    </a>
+  </div>
+</section>
+
+<footer>
+  <strong>🛰️ دريم سات | Dream Sat</strong><br>
+  للإلكترونيات والأطباق الفضائية — <a href="tel:01000473832">01000473832</a><br>
+  <span style="margin-top:0.4rem;display:block">جميع الحقوق محفوظة © 2025</span>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeOut(event)">
+  <div class="modal" id="modal">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-emoji" id="mEmoji"></div>
+    <div class="modal-title" id="mTitle"></div>
+    <div class="modal-desc" id="mDesc"></div>
+    <div class="price-list" id="mList"></div>
+    <a id="mWa" href="#" class="modal-wa-btn" target="_blank">💬 استفسر عن هذا المنتج على واتساب</a>
+  </div>
+</div>
+
+<script>
+// Stars
+const sw = document.getElementById('starsWrap');
+sw.style.cssText='position:absolute;inset:0;overflow:hidden;pointer-events:none';
+for(let i=0;i<60;i++){
+  const s=document.createElement('div');
+  s.className='star';
+  s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s;animation-duration:${2+Math.random()*3}s;opacity:${Math.random()*0.8}`;
+  sw.appendChild(s);
+}
+
+function goTo(sel){document.querySelector(sel).scrollIntoView({behavior:'smooth'})}
+
+function filterProds(cat,btn){
+  document.querySelectorAll('.prod-card').forEach(c=>{
+    c.classList.toggle('hidden',cat!=='all'&&c.dataset.cat!==cat);
+  });
+  if(btn){
+    document.querySelectorAll('.pnav-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+  goTo('#products');
+}
+
+const prods = {
+  receivers:{
+    emoji:'📺',name:'ريسيفرات',
+    desc:'ريسيفرات بكل الأنواع — الأسعار مرتبة من الأرخص للأغلى',
+    items:[
+      {n:'ريسيفر عادي SD',p:'500 ج'},
+      {n:'ريسيفر HD أساسي',p:'650 ج'},
+      {n:'ريسيفر HD',p:'800 ج'},
+      {n:'ريسيفر HD متطور',p:'1000 ج'},
+      {n:'ريسيفر 4K',p:'1200 ج'},
+      {n:'ريسيفر IPTV',p:'1500 ج'},
+      {n:'ريسيفر IPTV بريميوم',p:'2000 ج'},
+    ],
+    wa:'عاوز%20استفسر%20عن%20الريسيفرات%20وأسعارها'
+  },
+  cameras:{
+    emoji:'📹',name:'كاميرات مراقبة',
+    desc:'كاميرات وسيستمات مراقبة للمنازل والمحلات — داخلي وخارجي — ماركات موثوقة',
+    items:[
+      {n:'كاميرا داخلية 2MP',p:'تواصل للسعر'},
+      {n:'كاميرا خارجية 2MP',p:'تواصل للسعر'},
+      {n:'كاميرا 4MP HD',p:'تواصل للسعر'},
+      {n:'كاميرا 8MP 4K',p:'تواصل للسعر'},
+      {n:'سيستم 4 كاميرات + DVR',p:'تواصل للسعر'},
+      {n:'سيستم 8 كاميرات + DVR',p:'تواصل للسعر'},
+    ],
+    wa:'عاوز%20استفسر%20عن%20كاميرات%20المراقبة%20وأسعارها'
+  },
+  dish:{
+    emoji:'📡',name:'أطباق الدش',
+    desc:'أطباق دش بأحجام مختلفة وكل مستلزمات الدش',
+    items:[
+      {n:'طبق دش 60 سم',p:'تواصل للسعر'},
+      {n:'طبق دش 90 سم',p:'تواصل للسعر'},
+      {n:'طبق دش 120 سم',p:'تواصل للسعر'},
+      {n:'LNB أحادي',p:'تواصل للسعر'},
+      {n:'LNB رباعي',p:'تواصل للسعر'},
+      {n:'كيبل دش (لكل متر)',p:'تواصل للسعر'},
+    ],
+    wa:'عاوز%20استفسر%20عن%20أطباق%20الدش%20وأسعارها'
+  },
+  remotes:{
+    emoji:'🎮',name:'ريموت كنترول',
+    desc:'ريموتات لكل الأجهزة — الأسعار مرتبة من الأرخص للأغلى',
+    items:[
+      {n:'ريموت صيني عادي',p:'25 ج'},
+      {n:'ريموت صيني كويس',p:'35 ج'},
+      {n:'ريموت أصلي',p:'100 ج'},
+      {n:'ريموت IPTV',p:'120 ج'},
+      {n:'ريموت Universal',p:'تواصل للسعر'},
+    ],
+    wa:'عاوز%20استفسر%20عن%20الريموتات%20وأسعارها'
+  },
+  earphones:{
+    emoji:'🎧',name:'سماعات وإيربود',
+    desc:'سماعات وإيربود لاسلكية — الأسعار مرتبة من الأرخص للأغلى',
+    items:[
+      {n:'هيدفون ميزانية',p:'175 ج'},
+      {n:'إيربود ميزانية',p:'275 ج'},
+      {n:'هيدفون متوسط',p:'300 ج'},
+      {n:'إيربود متوسط',p:'400 ج'},
+      {n:'هيدفون بريميوم',p:'500 ج'},
+      {n:'إيربود بريميوم',p:'700 ج'},
+    ],
+    wa:'عاوز%20استفسر%20عن%20السماعات%20والإيربود%20وأسعارها'
+  },
+  accessories:{
+    emoji:'🔌',name:'شواحن وإكسسوارات',
+    desc:'شواحن وإكسسوارات بكل الأنواع والأسعار',
+    items:[
+      {n:'شاحن موبايل عادي',p:'تواصل للسعر'},
+      {n:'شاحن فاست شارج',p:'تواصل للسعر'},
+      {n:'وصلة AV',p:'تواصل للسعر'},
+      {n:'وصلة 1 في 1',p:'تواصل للسعر'},
+      {n:'ماوس',p:'تواصل للسعر'},
+      {n:'كيبورد',p:'تواصل للسعر'},
+    ],
+    wa:'عاوز%20استفسر%20عن%20الشواحن%20والإكسسوارات'
+  },
+  radio:{
+    emoji:'📻',name:'راديو وأجهزة متنوعة',
+    desc:'أجهزة راديو وإلكترونيات متنوعة',
+    items:[
+      {n:'راديو صغير محمول',p:'تواصل للسعر'},
+      {n:'راديو كبير',p:'تواصل للسعر'},
+      {n:'أجهزة إلكترونية متنوعة',p:'تواصل للسعر'},
+    ],
+    wa:'عاوز%20استفسر%20عن%20الراديو%20والأجهزة%20المتنوعة'
+  }
+};
+
+function openModal(key){
+  const p=prods[key]; if(!p) return;
+  document.getElementById('mEmoji').textContent=p.emoji;
+  document.getElementById('mTitle').textContent=p.name;
+  document.getElementById('mDesc').textContent=p.desc;
+  let html=`<div class="price-list-head"><span>المنتج</span><span>السعر</span></div>`;
+  p.items.forEach(i=>{html+=`<div class="price-item"><span class="price-item-name">${i.n}</span><span class="price-item-val">${i.p}</span></div>`});
+  document.getElementById('mList').innerHTML=html;
+  document.getElementById('mWa').href=`https://wa.me/201000473832?text=${p.wa}`;
+  document.getElementById('modalOverlay').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeModal(){
+  document.getElementById('modalOverlay').classList.remove('open');
+  document.body.style.overflow='';
+}
+function closeOut(e){if(e.target===document.getElementById('modalOverlay'))closeModal()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+</script>
+</body>
+</html>
